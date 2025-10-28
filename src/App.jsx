@@ -25,6 +25,7 @@ function App() {
 
 
   const inputChangeHandler = (e) => {
+    e.stopPropagation();
 
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }))
     // console.log(e.target.name)
